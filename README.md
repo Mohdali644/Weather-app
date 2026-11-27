@@ -2,9 +2,7 @@
 
 A lightweight real-time weather app built from scratch to test and practice core React fundamentals—including hooks, controlled forms, conditional rendering, and chained asynchronous API calls.
 
-<!-- Uncomment and replace once you add a screenshot
 ![Weather App Screenshot](./screenshot.png)
--->
 
 ## Features
 
