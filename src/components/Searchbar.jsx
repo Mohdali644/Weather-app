@@ -14,7 +14,7 @@ const Searchbar = ({ city, setCity, onSearch }) => {
           setCity(e.target.value);
         }}
         placeholder="Search City...."
-        className="flex px-5 py-2.5 bg-slate-800 border border-slate-800 text-white outline-none focus:border-sky-400 rounded-3xl"
+        className="flex px-5 py-2.5 bg-slate-800 border border-slate-800 text-white outline-none focus:border-sky-400 focus:border-2 rounded-3xl"
       />
       <button
         type="submit"
