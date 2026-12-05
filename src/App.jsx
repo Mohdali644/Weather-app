@@ -10,7 +10,7 @@ const App = () => {
   const [error, setError] = useState("");
   const [weather, setWeather] = useState(null);
 
-  const fetchWeather = async(cityName) => {
+  const fetchWeather = async (cityName) => {
     setError("");
     setLoading(true);
     try {
@@ -41,7 +41,7 @@ const App = () => {
     } finally {
       setLoading(false);
     }
-  }
+  };
 
   const handleSearch = (e) => {
     e.preventDefault();
@@ -58,10 +58,14 @@ const App = () => {
     <div className="min-h-screen bg-slate-950 text-white flex flex-col items-center justify-center gap-6 p-6">
       <h1 className="text-3xl font-bold tracking-tight">Weather App</h1>
       <Searchbar city={city} setCity={setCity} onSearch={handleSearch} />
-      
+
       {loading && <p className="text-slate-400">Fetching weather...</p>}
-    {error && <p className="text-red-400 bg-red-950/50 border border-red-800 px-4 py-2 rounded-lg">{error}</p>}
-    {!loading && !error  && <CurrentWeather weather={weather} />}
+      {error && (
+        <p className="text-red-400 bg-red-950/50 border border-red-800 px-4 py-2 rounded-lg">
+          {error}
+        </p>
+      )}
+      {!loading && !error && <CurrentWeather weather={weather} />}
     </div>
   );
 };
